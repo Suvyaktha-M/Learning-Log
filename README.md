@@ -2,7 +2,7 @@
 
 Welcome to my learning journey!  
 
-This repository documents my progress in programming, computer science, and software development.  
+This repository documents my progress in programming by improving my skills with small coding assignments and projects.  
 
 Project -1:   
 Number Game  
