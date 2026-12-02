@@ -3,6 +3,7 @@
 Welcome to my learning journey!  
 
 This repository documents my progress in programming by improving my skills with small coding assignments and projects.  
+Learn → Build → Experiment → Improve. 🚀   
 
 Project -1:   
 Number Game  
@@ -14,5 +15,3 @@ Gender Classifcaton
 -- Trained a small classification ML Algorithm on small dataset.  
 -- Objective: To classify geneder based on 3 paramaeters.  
 -- Parameters: Height, Weight, Shoe Size.  
-
-Learn → Build → Experiment → Improve. 🚀
