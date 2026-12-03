@@ -16,3 +16,5 @@ Gender Classifcaton
 -- Trained a small classification ML Algorithm on small dataset.  
 -- Objective: To classify geneder based on 3 paramaeters.  
 -- Parameters: Height, Weight, Shoe Size.  
+
+Project -3:
