@@ -17,7 +17,7 @@ Gender Classifcaton
 -- Objective: To classify geneder based on 3 paramaeters.  
 -- Parameters: Height, Weight, Shoe Size.  
 
-Project -3:
+Project -3:  
 Password Strength Checker  
 -- Python program to determine the strength of the password.  
 -- Parameters: Lowercase, Uppercase, Number, Special Symbol.  
