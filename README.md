@@ -23,3 +23,6 @@ Password Strength Checker
 -- Parameters: Lowercase, Uppercase, Number, Special Symbol.  
 
 Project -4:
+Iris dataset Classification
+-- Trained 2 ML algorithms on Iris dataset to predict the color.  
+-- Algorithms are:  
