@@ -26,3 +26,6 @@ Project -4:
 Iris dataset Classification  
 -- Trained 2 ML algorithms on Iris dataset to predict the color.  
 -- Algorithms are:  
+1) Logistic Regression  
+2) Linear Discriminant Analysis (LDA)  
+3) K-Nearest Neighbours (KNN)  
