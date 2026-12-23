@@ -32,3 +32,6 @@ Iris dataset Classification
 1) Logistic Regression  
 2) Linear Discriminant Analysis (LDA)  
 3) K-Nearest Neighbours (KNN)  
+
+
+Project -5:
