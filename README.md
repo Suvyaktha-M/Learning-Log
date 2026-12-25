@@ -34,4 +34,7 @@ Iris dataset Classification
 3) K-Nearest Neighbours (KNN)  
 
 
-Project -5:
+Project -5:  
+Data Exploration of Titanic Dataset  
+-- Performed Statistical Summary  
+-- Understood basic exploration of data.
