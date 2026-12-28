@@ -37,4 +37,8 @@ Iris dataset Classification
 Project -5:  
 Data Exploration of Titanic Dataset  
 -- Performed Statistical Summary  
--- Understood basic exploration of data.
+-- Understood basic exploration of data.  
+
+
+Project -6:
+
