@@ -41,4 +41,7 @@ Data Exploration of Titanic Dataset
 
 
 Project -6:
+Supervised Learning mechanisms.  
 
+6.1 Classification   
+6.2 Regression. 
