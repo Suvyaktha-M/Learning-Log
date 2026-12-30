@@ -2,6 +2,7 @@
 
 Welcome to my learning journey!  
 
+My name is Suvyaktha.  
 This repository documents my progress in programming by improving my skills with small coding assignments and projects.  
 
 Learn → Build → Experiment → Improve. 🚀   
